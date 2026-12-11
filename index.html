@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b32">
+  <meta name="description" content="MboaMarket — les bonnes affaires près de chez vous à Bafoussam.">
+  <title>MboaMarket | Les bonnes affaires près de chez vous</title>
+  <style>
+    :root{--green:#123b32;--green2:#1d6652;--lime:#d9f36a;--cream:#f7f8f2;--ink:#18231f;--muted:#66736d;--line:#e3e9e3}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:var(--green);color:#fff;padding:17px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-size:1.35rem;font-weight:800;letter-spacing:-.5px}.brand span{color:var(--lime)}
+    .nav small{color:#d5e5dd}.hero{background:linear-gradient(120deg,#123b32,#1e6653);color:#fff;padding:58px 0 52px}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+    .eyebrow{color:var(--lime);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem}
+    h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.04;letter-spacing:-1.8px;margin:12px 0 16px}
+    .hero p{color:#e1eee8;max-width:580px;font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .primary{background:var(--lime);color:#173329}.secondary{border:1px solid #b7d0c4;color:#fff}
+    .hero-note{background:#ffffff12;border:1px solid #ffffff2b;border-radius:18px;padding:24px}
+    .hero-note strong{display:block;font-size:1.1rem;margin-bottom:7px}.hero-note p{font-size:.95rem;margin:0}
+    main{padding:38px 0 60px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+    h2{font-size:1.55rem;margin:0}.sub{color:var(--muted);margin:5px 0 0}
+    .search{display:flex;gap:9px;margin:22px 0 28px}.search input{flex:1;min-width:0;padding:14px 15px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:#fff}
+    .search button{background:var(--green);color:#fff;border:0;border-radius:10px;padding:0 18px;font-weight:700}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}.chip{background:#fff;border:1px solid var(--line);padding:8px 13px;border-radius:30px;color:#405149;font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.listing{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+    .placeholder{height:145px;display:grid;place-items:center;background:#e9f0e9;font-size:2.4rem}
+    .listing-body{padding:16px}.tag{display:inline-block;background:#edf5df;color:#47602b;padding:4px 8px;border-radius:20px;font-size:.75rem;font-weight:700}
+    .listing h3{margin:10px 0 4px;font-size:1.08rem}.price{font-weight:800;color:var(--green2);font-size:1.05rem}
+    .location{color:var(--muted);font-size:.88rem;margin-top:7px}
+    .notice{margin-top:27px;padding:17px 18px;background:#fff8df;border:1px solid #f0e3ae;border-radius:12px;color:#66551f;font-size:.9rem}
+    .cta{margin-top:38px;background:#e8f0e8;border-radius:18px;padding:27px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .cta p{margin:5px 0 0;color:var(--muted)}.cta .btn{background:var(--green);color:#fff;white-space:nowrap}
+    footer{background:#102f28;color:#d5e5dd;padding:25px 0;font-size:.88rem}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-note{max-width:500px}.grid{grid-template-columns:repeat(2,1fr)}.cta{align-items:flex-start;flex-direction:column}}
+    @media(max-width:500px){.grid{grid-template-columns:1fr}.search{flex-direction:column}.search button{padding:13px}.hero{padding:42px 0}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#">Mboa<span>Market</span></a><small>Votre marché local • Bafoussam</small></div></header>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Les bonnes affaires près de chez vous</div>
+      <h1>Achetez et vendez<br>près de chez vous.</h1>
+      <p>Découvrez des annonces locales à Bafoussam : téléphones, maison, mode, véhicules et bien plus encore.</p>
+      <div class="actions"><a class="btn primary" href="https://wa.me/237675426041?text=Bonjour%20MboaMarket%2C%20je%20souhaite%20proposer%20une%20annonce.">Proposer une annonce</a><a class="btn secondary" href="#annonces">Voir les annonces</a></div>
+    </div>
+    <div class="hero-note"><strong>Bienvenue sur MboaMarket !</strong><p>Une plateforme de petites annonces pensée pour rapprocher acheteurs et vendeurs de Bafoussam.</p></div>
+  </div></section>
+  <main class="wrap" id="annonces">
+    <div class="section-head"><div><h2>Annonces à découvrir</h2><p class="sub">Exemples de présentation — annonces de démonstration.</p></div></div>
+    <div class="search"><input id="q" type="search" placeholder="Rechercher un article, une catégorie…"><button type="button" onclick="filterListings()">Rechercher</button></div>
+    <div class="chips"><span class="chip">Téléphones</span><span class="chip">Immobilier</span><span class="chip">Véhicules</span><span class="chip">Mode</span><span class="chip">Maison</span><span class="chip">Services</span></div>
+    <div class="grid" id="listingGrid">
+      <article class="listing" data-search="smartphone téléphone exemple démonstration"><div class="placeholder">📱</div><div class="listing-body"><span class="tag">Téléphones</span><h3>Smartphone — exemple</h3><div class="price">Prix à confirmer</div><div class="location">📍 Bafoussam • Démonstration</div></div></article>
+      <article class="listing" data-search="chaise salon maison exemple démonstration"><div class="placeholder">🪑</div><div class="listing-body"><span class="tag">Maison</span><h3>Chaise de salon — exemple</h3><div class="price">Prix à confirmer</div><div class="location">📍 Bafoussam • Démonstration</div></div></article>
+      <article class="listing" data-search="sac mode exemple démonstration"><div class="placeholder">👜</div><div class="listing-body"><span class="tag">Mode</span><h3>Sac — exemple</h3><div class="price">Prix à confirmer</div><div class="location">📍 Bafoussam • Démonstration</div></div></article>
+    </div>
+    <div class="notice"><strong>Important :</strong> les articles affichés ici sont des exemples de démonstration, pas des offres réelles. Les annonces envoyées par WhatsApp devront être vérifiées et approuvées par l'administrateur avant publication.</div>
+    <section class="cta"><div><h2>Vous avez quelque chose à vendre ?</h2><p>Envoyez les détails et les photos de votre article à l'équipe MboaMarket.</p></div><a class="btn" href="https://wa.me/237675426041?text=Bonjour%20MboaMarket%2C%20je%20souhaite%20publier%20une%20annonce.">Contacter MboaMarket sur WhatsApp</a></section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 MboaMarket — Bafoussam, Cameroun</span><span>Contact : dominiknegou@gmail.com</span></div></footer>
+  <script>
+    function filterListings(){
+      const q=document.getElementById('q').value.toLowerCase().trim();
+      document.querySelectorAll('.listing').forEach(card=>{
+        card.style.display=card.dataset.search.includes(q)?'':'none';
+      });
+    }
+    document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')filterListings()});
+  </script>
+</body>
+</html>
